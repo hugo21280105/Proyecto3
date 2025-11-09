@@ -1,0 +1,14 @@
+{
+  "crops": [
+    {
+      "id": "wheat",
+      "name": "Trigo",
+      "growDays": 3
+    },
+    {
+      "id": "carrot",
+      "name": "Zanahoria",
+      "growDays": 4
+    }
+  ]
+}
